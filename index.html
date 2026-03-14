@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Royal Wax and Brows Studio</title>
+    <meta
+      name="description"
+      content="Royal Wax and Brows Studio in Wigan offering waxing, brows, lashes, tinting, and WhatsApp booking."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              heading: ['Playfair Display', 'serif'],
+              body: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              blossom: '#f59ac2',
+              blush: '#ffd9ea',
+              turquoise: '#58c8c6',
+              tealdeep: '#0f7778',
+            },
+            boxShadow: {
+              soft: '0 18px 50px rgba(88, 200, 198, 0.12)',
+            }
+          }
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
